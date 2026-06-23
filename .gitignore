@@ -1,0 +1,26 @@
+# Dependencias (se reinstalan con npm install, nunca se suben)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build del frontend
+client/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Capturas de pantalla (auxiliares, no son parte del proyecto)
+*.png
+
+# Base de datos SQLite antigua (ya migramos a MySQL; los datos van en el .sql)
+data/
+*.db
